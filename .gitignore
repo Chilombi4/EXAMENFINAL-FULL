@@ -1,0 +1,14 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Backend
+backend/target/
+backend/*.db
+
+# Editores y sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
