@@ -5,6 +5,8 @@ Tienda de juegos de mesa y accesorios de escritorio. Monorepo Fullstack.
 - `backend/`: Spring Boot 3 + JPA + SQLite + JWT
 - `frontend/`: React + Vite + React-Bootstrap + Axios + Jest
 
+El backend requiere JDK 25 (LTS).
+
 ## Ejecutar
 ```bash
 cd backend && mvn spring-boot:run     # http://localhost:8080
